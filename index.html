@@ -1,502 +1,875 @@
 <!DOCTYPE html>
-<html >
+<html lang="en">
 <head>
-  <!-- Site made with Mobirise Website Builder v4.8.7, https://mobirise.com -->
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="generator" content="Mobirise v4.8.7, mobirise.com">
-  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+  <meta name="description" content="Evans Otieno Omondi - Mathematical Modeler and Associate Research Scientist specializing in infectious disease modeling, spatial statistics, and machine learning for public health in Sub-Saharan Africa.">
+  <meta name="author" content="Evans Otieno Omondi">
   <link rel="shortcut icon" href="assets/images/logo2.png" type="image/x-icon">
-  <meta name="description" content="Serina Chang's website">
-  <meta name="google-site-verification" content="z5Q9TKJzlYJDjjt7unEY9G5qvF1gfoc-oxvGq5XikOE" />
-  <title>Serina Chang</title>
-  <link rel="stylesheet" href="assets/web/assets/mobirise-icons/mobirise-icons.css">
-  <link rel="stylesheet" href="assets/tether/tether.min.css">
+  <title>Evans Otieno Omondi | Mathematical Modeler & Research Scientist</title>
+
+  <!-- Bootstrap CSS -->
   <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
-  <link rel="stylesheet" href="assets/bootstrap/css/bootstrap-grid.min.css">
-  <link rel="stylesheet" href="assets/bootstrap/css/bootstrap-reboot.min.css">
-  <link rel="stylesheet" href="assets/dropdown/css/style.css">
-  <link rel="stylesheet" href="assets/theme/css/style.css">
-  <link rel="stylesheet" href="assets/mobirise/css/mbr-additional.css" type="text/css">
+
+  <!-- Custom CSS -->
+  <style>
+    /* Root Variables */
+    :root {
+      --primary-color: #0f172a;
+      --secondary-color: #c2410c;
+      --text-primary: #1e293b;
+      --text-secondary: #64748b;
+      --bg-light: #f8fafc;
+      --bg-white: #ffffff;
+      --border-color: #e2e8f0;
+    }
+
+    /* Base Typography */
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Inter', system-ui, sans-serif;
+      font-size: 17px;
+      line-height: 1.7;
+      color: var(--text-primary);
+      background-color: var(--bg-white);
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      font-weight: 700;
+      line-height: 1.3;
+      color: var(--primary-color);
+      margin-bottom: 1.5rem;
+    }
+
+    h1 { font-size: 3rem; }
+    h2 { font-size: 2.25rem; }
+    h3 { font-size: 1.75rem; }
+    h4 { font-size: 1.25rem; }
+
+    p {
+      margin-bottom: 1.25rem;
+      color: var(--text-primary);
+    }
+
+    a {
+      color: #1a56db;
+      text-decoration: underline;
+    }
+
+    a:hover {
+      color: #1e40af;
+    }
+
+    /* Navigation */
+    .navbar {
+      background-color: var(--primary-color);
+      padding: 1rem 0;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+
+    .navbar-brand {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: white !important;
+    }
+
+    .nav-link {
+      color: rgba(255,255,255,0.9) !important;
+      font-size: 1rem;
+      padding: 0.5rem 1rem !important;
+      transition: color 0.2s ease;
+    }
+
+    .nav-link:hover {
+      color: white !important;
+    }
+
+    /* Hero Section */
+    .hero-section {
+      background: #ffffff;
+      color: var(--text-primary);
+      padding: 4rem 0 3rem;
+      margin-top: 56px;
+      border-bottom: 2px solid var(--border-color);
+    }
+
+    .hero-section h1 {
+      color: var(--primary-color);
+      margin-bottom: 0.75rem;
+    }
+
+    .hero-section .subtitle {
+      font-size: 1.35rem;
+      color: var(--text-secondary);
+      margin-bottom: 1.5rem;
+      font-weight: 400;
+      min-height: 2rem;
+    }
+
+    .hero-section .bio {
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: var(--text-primary);
+    }
+
+    .hero-section .bio strong {
+      color: var(--secondary-color);
+      font-weight: 600;
+    }
+
+    .profile-img {
+      border-radius: 12px;
+      width: 100%;
+      max-width: 350px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      border: 4px solid white;
+    }
+
+    .contact-info {
+      font-size: 0.95rem;
+      line-height: 1.8;
+      color: var(--text-primary);
+      margin-top: 1.25rem;
+      background: white;
+      padding: 1.25rem;
+      border-radius: 8px;
+      border: 1px solid var(--border-color);
+    }
+
+    .contact-info a {
+      color: #1a56db;
+      font-weight: 500;
+      text-decoration: underline;
+    }
+
+    .hero-section .footer-links a {
+      background: var(--primary-color);
+      padding: 0.5rem 1rem;
+      border-radius: 4px;
+      color: white !important;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .hero-section .footer-links a:hover {
+      background: #1e293b;
+    }
+
+    /* Sections */
+    section {
+      padding: 4rem 0;
+    }
+
+    section:nth-child(even) {
+      background-color: #fafafa;
+    }
+
+    .section-title {
+      font-size: 2.25rem;
+      font-weight: 700;
+      color: var(--primary-color);
+      margin-bottom: 2.5rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 3px solid var(--secondary-color);
+      display: inline-block;
+    }
+
+    .content-max {
+      max-width: 900px;
+    }
+
+    /* News Section */
+    .news-item {
+      margin-bottom: 1rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .news-item:last-child {
+      border-bottom: none;
+    }
+
+    .news-date {
+      color: var(--secondary-color);
+      font-weight: 600;
+      font-style: italic;
+    }
+
+    /* Research Areas */
+    .research-area {
+      margin-bottom: 2rem;
+    }
+
+    .research-area h4 {
+      color: var(--primary-color);
+      font-weight: 700;
+      margin-bottom: 0.75rem;
+    }
+
+    .research-examples {
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+      font-style: italic;
+      line-height: 1.6;
+    }
+
+    /* Teaching Section */
+    .teaching-item {
+      margin-bottom: 1.5rem;
+    }
+
+    .teaching-period {
+      font-weight: 700;
+      color: var(--primary-color);
+    }
+
+    .teaching-item ul {
+      margin-top: 0.5rem;
+      margin-bottom: 0;
+    }
+
+    /* Getting Involved */
+    .involved-section {
+      margin-bottom: 2rem;
+    }
+
+    .involved-section h4 {
+      color: var(--primary-color);
+      font-weight: 700;
+      margin-bottom: 0.75rem;
+    }
+
+    /* Publications */
+    .publication {
+      margin-bottom: 2rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .publication:last-child {
+      border-bottom: none;
+    }
+
+    .pub-title {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--primary-color);
+      margin-bottom: 0.5rem;
+      line-height: 1.4;
+    }
+
+    .pub-authors {
+      color: var(--text-secondary);
+      margin-bottom: 0.35rem;
+      font-size: 0.95rem;
+    }
+
+    .pub-venue {
+      font-style: italic;
+      color: var(--text-secondary);
+      margin-bottom: 0.5rem;
+      font-size: 0.95rem;
+    }
+
+    .pub-links a {
+      font-size: 0.9rem;
+      margin-right: 1rem;
+      color: #2563eb;
+    }
+
+    /* Footer */
+    footer {
+      background-color: var(--primary-color);
+      color: white;
+      padding: 2.5rem 0 2rem;
+    }
+
+    footer h5 {
+      color: white;
+      font-size: 1.1rem;
+      margin-bottom: 1rem;
+    }
+
+    footer p {
+      color: rgba(255,255,255,0.8);
+      font-size: 0.95rem;
+      line-height: 1.7;
+    }
+
+    footer a {
+      color: #93c5fd;
+    }
+
+    footer a:hover {
+      color: #bfdbfe;
+    }
+
+    .footer-links {
+      margin-top: 1rem;
+    }
+
+    .footer-links a {
+      display: inline-block;
+      margin-right: 1.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .copyright {
+      text-align: center;
+      margin-top: 2rem;
+      padding-top: 2rem;
+      border-top: 1px solid rgba(255,255,255,0.2);
+      font-size: 0.9rem;
+      color: rgba(255,255,255,0.7);
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      h1 { font-size: 2.25rem; }
+      h2 { font-size: 1.75rem; }
+      .section-title { font-size: 1.75rem; }
+      .hero-section { padding: 3rem 0 2rem; }
+      .profile-img { max-width: 280px; margin: 0 auto 2rem; display: block; }
+    }
+
+    /* Smooth Scroll */
+    html {
+      scroll-behavior: smooth;
+    }
+
+    /* Focus States for Accessibility */
+    a:focus, button:focus {
+      outline: 2px solid #2563eb;
+      outline-offset: 2px;
+    }
+
+    /* Scroll to top button */
+    .scroll-to-top {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      background: var(--primary-color);
+      color: white;
+      width: 48px;
+      height: 48px;
+      border-radius: 4px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.3s ease;
+      z-index: 1000;
+      border: 1px solid var(--border-color);
+    }
+
+    .scroll-to-top.visible {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .scroll-to-top:hover {
+      opacity: 0.8;
+    }
 
 
-
+  </style>
 </head>
 <body>
-<section class="menu cid-rahrQEWLel" once="menu" id="menu1-7">
-    <nav class="navbar navbar-expand beta-menu navbar-dropdown align-items-center navbar-toggleable-sm" style="position: fixed; top: 0; width: 100%; z-index: 1030;">
-        <div class="container">
-            <a class="navbar-brand" href="#">
-                <span class="navbar-caption-wrap"><span class="navbar-caption text-white display-4">Serina Chang</span></span>
-            </a>
-            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                <ul class="navbar-nav ml-auto">
-                    <li class="nav-item"><a class="nav-link link text-white display-4" href="#research">Research</a></li>
-                    <li class="nav-item"><a class="nav-link link text-white display-4" href="#students">Getting Involved</a></li>
-                    <li class="nav-item"><a class="nav-link link text-white display-4" href="#papers">Papers</a></li>
-                    <li class="nav-item"><a class="nav-link link text-white display-4" href="assets/files/bio.txt" target="_blank">Bio</a></li>
-                    <li class="nav-item"><a class="nav-link link text-white display-4" href="fa25_cs294.html" target="_blank">Teaching</a></li>
-                </ul>
-            </div>
-        </div>
-    </nav>
-</section>
 
-<section class="engine"><a href="https://mobirise.info/l">free web templates</a></section><section class="header3 cid-raiagLNq4t" id="header3-v">
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
     <div class="container">
-        <div class="media-container-row">
-            <div class="mbr-figure" style="width: 40%;">
-                <img src="assets/images/serina_bw.jpeg">
-                <p class="mbr-text mbr-fonts-style display-7"><span style="font-style: normal; font-size: 75%">Photo credit: Aurora Brachman</span></p>
-                <p class="mbr-text mbr-fonts-style display-7"><span style="font-style: normal; font-size: 105%">
-                  serinac@berkeley.edu<br>
-                  Office: Berkeley Way West 8060<br>
-                  Pronouns: she/her<br>
-                  <a href="assets/files/CV.pdf" target="_blank">[CV]</a>
-                  <a href="https://scholar.google.com/citations?user=ADxG8S4AAAAJ" target="_blank">[Google Scholar]</a>
-                  <a href="https://x.com/serinachang5" target="_blank">[X]</a>
-                </span></p>
-            </div>
-
-            <div class="media-content" id="about">
-                <h1 class="mbr-section-title mbr-white pb-3 mbr-fonts-style display-1"><div><span style="font-size: 4.25rem;">Serina Chang</span></div></h1>
-                <div class="mbr-section-text mbr-white pb-3 ">
-                    <p class="mbr-text mbr-fonts-style display-7"><span style="font-style: normal; font-size: 105%">
-                      I am an Assistant Professor at UC Berkeley, jointly appointed in <a href="https://eecs.berkeley.edu/" target="_blank">EECS</a> and <a href="https://computationalhealth.berkeley.edu/" target="_blank">Computational Precision Health</a> and part of the <a href="https://bair.berkeley.edu/" target="_blank">Berkeley AI Research (BAIR)</a> Lab.
-                      <b>I am recruiting PhD students this cycle to start in Fall 2026!</b> Please see <a href="#students">Getting Involved</a> below for details.
-                    </span></p>
-                    <p class="mbr-text mbr-fonts-style display-7"><span style="font-style: normal; font-size: 105%">
-                       My research falls at the intersection of AI and human behavior, including modeling human behaviors with AI, improving and evaluating human-AI interaction, and developing AI tools for societal decision-making, with a focus on public health.
-                        My work is recognized by the KDD Dissertation Award, KDD Best Paper Award, Google Research Scholar Award, NSF Graduate Research Fellowship, Meta PhD Fellowship, 
-                      <!-- Stanford Finch Family Fellowship,  -->
-                        EECS Rising Stars, and Rising Stars in Data Science, 
-                        <!-- and Cornell Future Faculty Symposium, -->
-                      and has been featured by over 650 news outlets, including <em>The New York Times</em> and <em>The Washington Post</em>.
-                      Previously, I completed my PhD in CS at Stanford University, advised by <a href="https://cs.stanford.edu/people/jure/" target="_blank">Jure Leskovec</a> and <a href="https://web.stanford.edu/~jugander/" target="_blank">Johan Ugander</a>, and I was a postdoc at Microsoft Research in the <a href="https://www.microsoft.com/en-us/research/theme/computational-social-science/" target="_blank">Computational Social Science</a> group.
-                    </span></p>
-                </div>
-            </div>
-        </div>
-    </div>
-    <div class="container">
-        <h3>Recent News</h3>
-        <ul style="font-style: normal; font-size: 105%">
-            <li style="margin-bottom: 5px">
-                🎤 <i> Fall 2025</i>: please see my recent talk at the <a href="https://youtu.be/jcuoMrvB4dw?t=464" target="_blank">Berkeley EECS Colloquium</a> for a good overview of my current research!
-            </li>
-            <li style="margin-bottom: 5px">
-                🏆 <i> Aug 2025</i>: so honored to receive the <a href="https://kdd2025.kdd.org/awards/" target="_blank">KDD 2025 Dissertation Award</a> for my <a href="https://searchworks.stanford.edu/view/in00000163505" target="_blank">dissertation</a>, "Computational Methods for Human Networks and High-Stakes Decisions"! 
-            </li>
-            <li style="margin-bottom: 5px">
-                🏆 <i> Jul 2025</i>: I received a <a href="https://research.google/programs-and-events/research-scholar-program/recipients/" target="_blank">Google Research Scholar Award</a> for my proposal, "A New Generation of AI-Powered Population Health Models", on building rich multimodal models that unite behavioral, disease, and policy data to jointly model population dynamics, health, and interventions.
-            </li>
-            <li style="margin-bottom: 5px">
-                🎤 <i> Spring 2025</i>: keynote at <a href="https://contagion-science.virginia.edu/social-contagions-artificial-intelligence-and-democracy-workshop" target="_blank">UVA Workshop on Social Contagions, Artificial Intelligence, and Democracy</a>; invited talks at WHO Pandemic and Epidemic Intelligence Innovation Forum and <a href="https://computationalhealth.ucsf.edu/2025-conference-2/" target="_blank">Frontiers in Computational Health</a> conference; oral presentation at AAAI'25 and panelist at CHI'25; guest lectures at Princeton (<a href="https://manoelhortaribeiro.github.io/teaching/spring2025_machine_behavior" target="_blank">Machine Behavior</a>) and UCSF (Deep Learning for Biological and Clinical Research).
-            </li>
-            <li style="margin-bottom: 5px">
-                📄 <i> May 2025</i>: two papers accepted to <b>ACL 2025 main</b>! One <a href="https://aclanthology.org/2025.acl-long.1262/" target="_blank">paper</a> on evaluating human-AI interactions, where we conduct a large-scale user study converting static benchmark questions into human-AI conversations; one <a href="https://aclanthology.org/2025.acl-long.1028/" target="_blank">paper</a> on predicting public opinions with LLMs, where we show that fine-tuning on high-quality survey data greatly improves performance and generalizes to unseen subpopulations and surveys.
-            </li>
-            <li style="margin-bottom: 5px">
-                📄 <i> Mar 2025</i>: our <a href="https://ojs.aaai.org/index.php/ICWSM/article/view/35820" target="_blank">paper</a> on generating social networks with LLMs is accepted to <b>ICWSM 2025</b>! We show that LLMs can generate social networks with realistic structural features (eg, degree, clustering), but consistently overestimate political homophily / polarization.
-            </li>
-            <li style="margin-bottom: 5px">
-                📄 <i> Feb 2025</i>: our <a href="https://www.nature.com/articles/s41586-024-08564-w" target="_blank">perspective</a> on AI for infectious disease modeling is published in <em><b>Nature</b></em>! We discuss how AI can accelerate breakthroughs in answering key epidemiological questions and describe many potential use cases and challenges of AI in these contexts.
-            </li>
-            <li style="margin-bottom: 5px">
-                🎤 <i> Fall 2024</i>: invited talks at <a href="https://ide.mit.edu/events/fall-2024-ide-lunch-seminar-series/" target="_blank">MIT IDE Seminar</a> and Learning on Graphs NYC meetup; guest lectures at Stanford (<a href="https://joonspk-research.github.io/cs222-fall24/index.html" target="_blank">AI Agents and Simulation</a>), Berkeley (CPH Doctoral Seminar), CMU (AI & Emerging Economies), and Cornell Tech (Urban Data).
-            </li>
-            <li style="margin-bottom: 5px">
-                📄 <i> Aug 2024</i>: our <a href="https://www.nature.com/articles/s41467-024-50614-4" target="_blank">paper</a> on vaccines and search logs is published in <em><b>Nature Communications</b></em></a>! We develop graph ML methods to mine large-scale anonymized search logs and derive valuable insights about vaccine seeking and hesitancy.
-            </li>
-            <li style="margin-bottom: 5px">
-                🎤 <i> Jul 2024</i>: I'm attending IC2S2 in Philadelphia and ICML in Vienna! Presenting <a href="https://ojs.aaai.org/index.php/ICWSM/article/view/35820" target="_blank">work</a> on generating social networks with LLMs as a <b>plenary talk</b> at IC2S2 and <a href="https://proceedings.mlr.press/v235/chang24b.html" target="_blank">work</a> at ICML on inferring dynamic networks with iterative proportional fitting.
-            </li>
-            <li style="margin-bottom: 5px">
-                🎓 <i>Spring 2024</i>: I graduated from Stanford and defended my <a href="https://searchworks.stanford.edu/view/in00000163505" target="_blank">dissertation</a>! Special thanks to my <a href="assets/files/committee.jpg" target="_blank">thesis committee</a> and all the wonderful people who supported me throughout my PhD.
-                <!-- Here are recordings of the <a href="assets/files/defense-research.mp4" target="_blank">Defense</a> and <a href="assets/files/defense-acks.mp4" target="_blank">Acknowledgements</a>. -->
-            </li>
-            <li style="margin-bottom: 5px">
-                🎤 <i>Fall 2023-Spring 2024</i>: invited talks at Berkeley EECS & CPH, CMU Machine Learning Department, UW CSE (<a href="https://www.youtube.com/watch?v=v0XUtKtXwns" target="_blank">talk recording</a>), Cornell CS & Information Science, UIUC CS, Johns Hopkins CS, MIT Political Science & Schwarzman College of Computing, Columbia Business School DRO, NYU Stern TOPS, and Microsoft Research NYC. 
-            </li>
-            <!-- <li style="margin-bottom: 5px"> -->
-            <!-- <li style="margin-bottom: 5px">
-                🎤 <i> Jun 2024</i>: invited talk at Oxford Networks Seminar.
-            </li>
-            <li style="margin-bottom: 5px">
-                🎤 <i>Feb 2024</i>: invited talk at AAAI'24 <a href="https://sites.google.com/view/gclr2024/schedule?authuser=0" target="_blank">Workshop on Graphs and more Complex structures for Learning and Reasoning</a> (GCLR).
-            </li> -->
-            <!-- <li style="margin-bottom: 5px">
-                🏆 <i>Fall 2023</i>: accepted to <a href="https://datascience.uchicago.edu/research/postdoctoral-programs/rising-stars/" target="_blank">Rising Stars in Data Science</a>, organized by University of Chicago and UCSD; <a href="https://eecsrisingstars2023.cc.gatech.edu/" target="_blank">EECS Rising Stars</a> at Georgia Tech; and the <a href="https://facultydevelopment.cornell.edu/cornell-future-faculty-symposium/meet-the-2023-symposium-scholars/" target="_blank">Cornell Future Faculty Symposium</a>! 
-            </li> -->
-            <!-- <li style="margin-bottom: 5px">
-                🎤 <i>Fall 2023</i>: invited talks at the <a href="https://www.networkscienceinstitute.org/talks/serina-chang" target="_blank">Network Science Institute</a> at Northeastern and <a href="https://www.cs.stanford.edu/events/affiliates-events/stanford-graph-learning-workshop-2023" target="_blank">Stanford Graph Learning Workshop</a>. -->
-            </li>
-            <!-- <li style="margin-bottom: 5px">
-                🏆 <i>Sep 2023</i>: 
-            </li> -->
-            <!-- <li style="margin-bottom: 5px">
-                🎤 <i>Aug 2023</i>: I'm attending <b>KDD 2023</b>! I'm co-organizing the <a href="https://kdd-dssg.github.io/" target="_blank">Data Science for Social Good Workshop</a> (DSSG), 
-                presenting <a href="https://www.nature.com/articles/s41467-024-50614-4" target="_blank">our work</a> ⬇️ on search logs and vaccines, and moderating a panel at <a href="https://sites.google.com/g.ucla.edu/kdd2023/home" target="_blank">KDD EDI Day</a>. 
-            </li> -->
-         </ul>
-    </div>
-    <div class="container">
-        <h3>Teaching</h3>
-        <ul style="font-style: normal; font-size: 105%">
-            <li style="margin-bottom: 5px">
-            Fall 2025: <a href="fa25_cs294.html" target="_blank">Machine Learning & Human Behavior (CS 294-286)</a>
-        </li></ul>
-    </div>
-</section>
-
-<section class="mbr-section article content10 cid-rahvoGgnES" id="research">
-    <div class="container">
-        <div class="inner-container" style="width: 64%;">
-            <hr class="line" style="width: 25%;">
-            <div id="research" class="section-text align-center mbr-white mbr-fonts-style display-2">
-                Research</div>
-            <hr class="line" style="width: 25%;">
-        </div>
-    </div>
-</section>
-<section class="mbr-section article content1 cid-rahvnfiyQw" id="content2-9">
-    <div class="container">
-        <p class="mbr-text mbr-fonts-style display-7"><span style="font-style: normal; font-size: 115%">
-            Some research directions I'm currently excited about include (but are not limited to):
-        </span></p>
-        <p class="mbr-text mbr-fonts-style display-7">
-            <span style="font-style: normal; font-size: 105%">
-                <b>1) Inferring networks & behaviors from novel data sources.</b>  How do we infer hard-to-observe behaviors from novel data sources? How do we leverage aggregated or unlabeled data, balance privacy needs, and validate our inferences?<br>
-            </span>
-            <span style="font-style: normal; font-size: 100%">
-                <i>Examples</i>: inferring mobility networks from location data and modeling COVID-19 spread (<a href="https://www.nature.com/articles/s41586-020-2923-3" target="_blank"><em>Nature</em>'21</a>, <a href="https://proceedings.mlr.press/v235/chang24b.html" target="_blank">ICML'24</a>),
-                estimating vaccine uptake and hesitancy from anonymized search logs (<a href="https://www.nature.com/articles/s41467-024-50614-4" target="_blank"><em>Nature Comm</em>'24</a>), 
-                measuring polarization and immigration attitudes from political speeches (<a href="https://www.pnas.org/doi/10.1073/pnas.2120510119" target="_blank"><em>PNAS</em>'22</a>).
-            </span>
-        </p>
-        <p class="mbr-text mbr-fonts-style display-7">
-            <span style="font-style: normal; font-size: 105%">
-                <b>2) Simulating behaviors with generative AI.</b> How do we develop methods to address challenges in simulation, such as realism, bias, diversity, and scalability? How do we validate AI simulations and safely integrate them into real-world pipelines?<br>
-            </span>
-            <span style="font-style: normal; font-size: 100%"></span>
-                <i>Examples</i>: generating social networks with LLMs (<a href="https://ojs.aaai.org/index.php/ICWSM/article/view/35820" target="_blank">ICWSM'25</a>), 
-                predicting public opinions with LLM fine-tuning (<a href="https://aclanthology.org/2025.acl-long.1028/" target="_blank">ACL'25</a>),
-                generating individual-level mobility trajectories with diffusion models (<a href="https://youtu.be/jcuoMrvB4dw?t=3031" target="_blank">ongoing</a>),
-                <!-- synthetic survey respondents - LLM fine-tuning on public opinion surveys (<a href="https://aclanthology.org/2025.acl-long.1028/" target="_blank">ACL'25</a>), probing LLMs' knowledge of human opinions, when GNNs match LLM performance, combining human and synthetic respondents for bias correction. -->
-            </span>
-        </p>
-        <p class="mbr-text mbr-fonts-style display-7">
-            <span style="font-style: normal; font-size: 105%">
-                <b>3) Supporting public health and policy with AI.</b> How can AI and behavioral modeling help to guide more effective and equitable decision-making? How do we translate scientific advances into real-world decision-support tools?<br>
-            </span>
-            <span style="font-style: normal; font-size: 100%">
-                <i>Examples</i>: reopening dashboard for Virginia Dept of Health (<a href="https://dl.acm.org/doi/10.1145/3447548.3467182" target="_blank">KDD'21</a>),
-                vaccine site recommendations (<a href="https://ojs.aaai.org/index.php/AAAI/article/view/21529" target="_blank">IAAI'22</a>), 
-                spillover effects of pandemic policies (<a href="https://ojs.aaai.org/index.php/AAAI/article/view/26657" target="_blank">AAAI'23</a>), AI for infectious disease modeling (<a href="https://www.nature.com/articles/s41586-024-08564-w" target="_blank"><em>Nature</em>'25</a>),
-                collaboration with United Nations Development Programme (ongoing).
-            </span>
-        </span></p>
-        <p class="mbr-text mbr-fonts-style display-7"> 
-            <span style="font-style: normal; font-size: 105%">
-                <b>4) Building AI for human interaction.</b>
-                How do humans interact with AI in the real world and how do we incorporate human interaction into AI evaluation and development? How do we adapt AI to understand individuals' diverse values and needs and respond in high-stakes contexts?<br>
-            </span>
-            <span style="font-style: normal; font-size: 100%"></span>
-                <i>Examples</i>: converting static benchmarks into human-AI interactions and simulating human users (ChatBench, <a href="https://aclanthology.org/2025.acl-long.1262/" target="_blank">ACL'25</a>), building politically neutral AI (<a href="https://youtu.be/jcuoMrvB4dw?t=3118" target="_blank">ongoing</a>), LLM-based chatbots for public health (ongoing).
-        </p>
-    </div>
-</section>
-
-<section class="mbr-section article content10 cid-rahvoGgnES" id="students">
-    <div class="container">
-        <div class="inner-container" style="width: 64%;">
-            <hr class="line" style="width: 25%;">
-            <div id="research" class="section-text align-center mbr-white mbr-fonts-style display-2">
-                Getting Involved</div>
-            <hr class="line" style="width: 25%;">
-        </div>
-    </div>
-</section>
-<section class="mbr-section article content1 cid-rahvnfiyQw" id="content2-9">
-    <div class="container">
-        <p class="mbr-text mbr-fonts-style display-7">
-            <span style="font-style: normal; font-size: 115%">
-                <b>Prospective PhD students - I'm recruiting this cycle (to start in Fall 2026)!</b><br>
-            </span>
-            <span style="font-style: normal; font-size: 105%">
-                I can advise PhD students at UC Berkeley in <a href="https://eecs.berkeley.edu/" target="_blank">EECS </a> or <a href="https://computationalhealth.berkeley.edu/" target="_blank">Computational Precision Health</a> (CPH).
-                I'm generally interested in students who are skilled in ML and data science, care deeply about real-world impact and interdisciplinary work, have strong critical thinking skills, and are clear communicators. 
-                A strong research fit is also important, such as interests in AI, human behavior, networks/graphs, public health, computational social science, or any of the research directions described above.
-                I'll try to review all applications in related areas, but given the volume of applications, including my name makes it much likelier that your application will be flagged to me. For EECS or CPH, you can mention me by choosing my name when entering your faculty preferences on your application; you can also mention my name in your Statement of Purpose. For EECS, I will also be paying special attention to applications that select "AI-H" as their primary area.
-                For CPH, I will be paying special attention to applications that select "Community and Public Health" under Health Research Topics.
-            </span>
-        </p>
-        <p class="mbr-text mbr-fonts-style display-7">
-            <span style="font-style: normal; font-size: 115%">
-                <b>UC Berkeley undergrads and master's students</b><br>
-            </span>
-            <span style="font-style: normal; font-size: 105%">
-                If you are interested in working in my research lab, please fill out <a href="https://forms.gle/egAgfp7w2egaE5CF7" target="_blank"><b>this form</b></a> (requires UC Berkeley log-in). Applications are open on a rolling basis, but we're likelier to have open positions if you apply before the start of the semester.
-            </span>
-        </p>
-    </div>
-</section>
-
-<section class="mbr-section article content10 cid-rahvoGgnES" id="papers">
-    <div class="container">
-        <div class="inner-container" style="width: 64%;">
-            <hr class="line" style="width: 25%;">
-            <div id="pubs" class="section-text align-center mbr-white mbr-fonts-style display-2">
-                Selected Papers</div>
-            <hr class="line" style="width: 25%;">
-        </div>
-    </div>
-</section>
-<section class="mbr-section article content1 cid-rahvnfiyQw" id="content2-9">
-    <div class="container">
-        <div class="media-container-row">
-            <div class="mbr-fonts-style mbr-text display-5 col-md-11">
-                <p><span style="font-style: normal; font-size: 80%">Please see my <a href="assets/files/CV.pdf" target="_blank">CV</a> for a full list of papers.</span></p>
-                <blockquote>
-                    <p><span style="font-style: normal;"><strong>ChatBench: from static benchmarks to human-AI evaluation
-                    </strong><br>
-                        Serina Chang, Ashton Anderson, and Jake Hofman<br>
-                        ACL 2025 (main)<br>
-                        <a href="https://aclanthology.org/2025.acl-long.1262/" target="_blank">[paper]</a>
-                        <a href="https://huggingface.co/datasets/microsoft/ChatBench" target="_blank">[data]</a>
-                        <a href="https://github.com/serinachang5/interactive-eval" target="_blank">[code]</a>
-                        </span></p><br>
-
-                    <p><span style="font-style: normal;"><strong>Language model fine-tuning on scaled survey data for predicting distributions of public opinions
-                    </strong><br>
-                        Joseph Suh*, Erfan Jahanparast*, Suhong Moon*, Minwoo Kang*, and Serina Chang<br>
-                        ACL 2025 (main)<br>
-                        <a href="https://aclanthology.org/2025.acl-long.1028/" target="_blank">[paper]</a>
-                        <a href="https://huggingface.co/datasets/jjssuh/subpop" target="_blank">[data]</a>
-                        <a href="https://github.com/josephjeesungsuh/subpop" target="_blank">[code]</a>
-                        </span></p><br>
-
-                    <p><span style="font-style: normal;"><strong>LLMs generate structurally realistic social networks but overestimate political homophily
-                    </strong><br>
-                        Serina Chang*, Alicja Chaszczewicz*, Emma Wang, Maya Josifovska, Emma Pierson, and Jure Leskovec<br>
-                        ICWSM 2025<br>
-                        Presented at IC2S2 2024 as <b style="color:#cc00ff">Plenary Talk</b> (2.8% submissions)<br>
-                        <a href="https://ojs.aaai.org/index.php/ICWSM/article/view/35820" target="_blank">[paper]</a>
-                        <a href="https://github.com/snap-stanford/llm-social-network" target="_blank">[code]</a>
-                        </span></p><br>
-
-                    <p><span style="font-style: normal;"><strong>Artificial intelligence for modelling infectious disease epidemics
-                    </strong><br>
-                    Moritz U. G. Kraemer*, Joseph L.-H. Tsui*, Serina Chang*, Spyros Lytras, Mark P. Khurana, Samantha
-                    Vanderslott, Sumali Bajaj, Neil Scheidwasser, Jacob Liam Curran-Sebastian, ..., and Samir Bhatt*<br>
-                        <em>Nature</em> 2025<br>
-                        <a href="https://www.nature.com/articles/s41586-024-08564-w" target="_blank">[paper]</a>
-                        </span></p><br>
-
-                    <!-- <p><span style="font-style: normal;"><strong>Learning production functions for supply chains with graph neural networks</strong><br>
-                        Serina Chang, Zhiyin Lin, Benjamin Yan, Swapnil Bembde, Qi Xiu, Chi Heem Wong, Yu Qin, Frank Kloster, Xi Luo, Raj Palleti, and Jure Leskovec<br>
-                        Under review<br>
-                        Also presented at Stanford Graph Learning Workshop 2023 (invited talk); Stanford Causal Science Conference 2023 (oral)<br>
-                        <a href="https://arxiv.org/abs/2407.18772" target="_blank">[paper]</a>
-                        <a href="https://github.com/snap-stanford/supply-chains/tree/tgb" target="_blank">[code]</a>
-                        </span></p><br> -->
-
-                    <p><span style="font-style: normal;"><strong>Measuring vaccination coverage and concerns of vaccine holdouts from web search logs</strong><br>
-                        Serina Chang, Adam Fourney, and Eric Horvitz<br>
-                        <em>Nature Communications</em> 2024<br>
-                        Also presented at KDD 2023 <a href="https://epidamik.github.io/" target="_blank">Workshop on Epidemiology Meets Data Mining and Knowledge Discovery</a> (oral) 
-                        and KDD 2023 <a href="https://kdd-dssg.github.io/" target="_blank">Workshop on Data Science for Social Good</a> (oral)<br>
-                        <a href="https://www.nature.com/articles/s41467-024-50614-4" target="_blank">[paper]</a>
-                        <a href="https://github.com/microsoft/vaccine_search_study" target="_blank">[data & code]</a>
-                        </span></p><br>
-                            
-                  <p><span style="font-style: normal;"><strong>Inferring dynamic networks from marginals with iterative proportional fitting</strong><br>
-                  Serina Chang*, Frederic Koehler*, Zhaonan Qu*, Jure Leskovec, and Johan Ugander<br>
-                  ICML 2024<br>
-                  Also presented at <em>Learning on Graphs</em> 2023 (extended abstract)<br>
-                  <a href="https://proceedings.mlr.press/v235/chang24b.html" target="_blank">[paper]</a>
-                  <a href="https://github.com/snap-stanford/ipf-network-inference" target="_blank">[code]</a>
-                  </span></p><br>
-
-                  <p><span style="font-style: normal;"><strong>Estimating geographic spillover effects of COVID-19 policies from large-scale mobility networks</strong><br>
-                  Serina Chang, Damir Vrabac, Jure Leskovec, and Johan Ugander<br>
-                  AAAI 2023<br>
-                  Also presented at KDD 2022 <a href="https://kdd-humanitarian-mapping.herokuapp.com/" target="_blank">Workshop on Data-driven Humanitarian Mapping and Policymaking</a> (oral) and IC2S2 2022<br>
-                  <a href="https://ojs.aaai.org/index.php/AAAI/article/view/26657" target="_blank">[paper]</a>
-                  <a href="https://github.com/snap-stanford/covid-spillovers" target="_blank">[code]</a>
-                  </span></p><br>
-
-                  <p><span style="font-style: normal;"><strong>Computational analysis of 140 years of US political speeches reveals more positive but increasingly polarized framing of immigration</strong><br>
-                  Dallas Card, Serina Chang, Chris Becker, Julia Mendelsohn, Rob Voigt, Leah Boustan, Ran Abramitzky, and Dan Jurafsky<br>
-                  <em>PNAS</em> 2022<br>
-                  Article in <a href="https://hai.stanford.edu/news/how-have-attitudes-towards-us-immigration-changed" target="_blank">Stanford HAI News</a> by Edmund L. Andrews<br>
-                  <a href="https://www.pnas.org/doi/10.1073/pnas.2120510119" target="_blank">[paper]</a>
-                  <a href="https://github.com/dallascard/us-immigration-speeches/" target="_blank">[code]</a>
-                  </span></p><br>
-
-                  <!-- <p><span style="font-style: normal;"><strong>To recommend or not? A model-based comparison of item-matching processes</strong><br>
-                  Serina Chang and Johan Ugander<br>
-                  ICWSM 2022<br>
-                  Also presented at IC2S2 2021 (oral)<br>
-                  <a href="https://ojs.aaai.org/index.php/ICWSM/article/view/19272" target="_blank">[paper]</a>
-                  <a href="https://github.com/serinachang5/orgrecsimulations" target="_blank">[code]</a>
-                  </span></p><br> -->
-
-                  <!-- <p><span style="font-style: normal;"><strong>Data-driven real-time strategic placement of mobile vaccine distribution sites</strong><br>
-                    Zakaria Mehrab, Mandy L. Wilson, Serina Chang, Galen Harrison, Bryan L. Lewis,
-                    Alex Tellionis, Justin Crow, Dennis Kim, Scott Spillman, Kate Peters, Jure Leskovec, and
-                    Madhav Marathe<br>
-                  IAAI 2022<br>
-                  <a href="https://ojs.aaai.org/index.php/AAAI/article/view/21529" target="_blank">[paper]</a>
-                  </span></p><br> -->
-
-                  <p><span style="font-style: normal;"><strong>Supporting COVID-19 policy response with large-scale mobility-based modeling</strong><br>
-                  Serina Chang, Mandy L. Wilson, Bryan Lewis, Zakaria Mehrab, Komal K. Dudakiya, Emma Pierson, Pang Wei Koh, Jaline Gerardin, Beth Redbird, David Grusky, Madhav Marathe, and Jure Leskovec<br>
-                  KDD 2021, Applied Data Science Track - <b style="color:#cc00ff">Best Paper Award</b><br>
-                  <a href="https://dl.acm.org/doi/10.1145/3447548.3467182" target="_blank">[paper]</a>
-                  <a href="https://github.com/snap-stanford/covid-mobility-tool" target="_blank">[code]</a>
-                  <a href="https://ai.stanford.edu/blog/covid-policy-tool/" target="_blank">[blog post]</a>
-                  </span></p><br>
-
-                  <p><span style="font-style: normal;"><strong>Mobility network models of COVID-19 explain inequities and inform reopening</strong><br>
-                    Serina Chang*, Emma Pierson*, Pang Wei Koh*, Jaline Gerardin, Beth Redbird, David Grusky, and Jure Leskovec<br>
-                    <em>Nature</em> 2021<br>
-                    Commentary in <a href="https://www.nature.com/articles/d41586-020-02964-4">Nature News and Views</a> by Kevin Ma and Dr. Marc Lipsitch<br>
-                    Interactive article in <a href="https://www.nytimes.com/interactive/2020/12/16/opinion/coronavirus-shutdown-strategies.html">The New York Times</a> by Yaryna Serkez<br>
-                    Selected media coverage: <a href="https://www.nytimes.com/2020/11/10/health/covid-indoor-venues-infections.html">The New York Times</a>,
-                    <a href="https://www.washingtonpost.com/health/2020/11/10/coronavirus-restaurants-gyms-hotels-risk/">The Washington Post</a>,
-                    <a href="https://www.bloomberg.com/news/articles/2020-11-10/covid-superspreader-risk-is-linked-to-restaurants-gyms-hotels?srnd=premium">Bloomberg</a>,
-                    <a href="https://edition.cnn.com/2020/11/10/health/covid-19-modeling-high-risk-places-study-wellness/index.html">CNN</a>,
-                    <a href="https://www.wired.com/story/thinking-about-a-holiday-gathering-look-at-this-map/">Wired</a>,
-                    <a href="https://www.technologyreview.com/2020/11/10/1011930/a-cap-on-numbers-in-restaurants-could-stop-them-becoming-covid-hotspots/amp/">MIT Technology Review</a>,
-                    and <a href="https://news.stanford.edu/2020/11/10/computer-model-can-predict-covid-19s-spread/">Stanford Press</a><br>
-                    Also presented at Networks 2021 (oral), 
-                    NeurIPS 2020 <a href="https://ml4health.github.io/2020/" target="_blank">Workshop on Machine Learning for Health</a>, 
-                    NeurIPS 2020 <a href="https://nips.cc/virtual/2020/public/e_covid19.html" target="_blank">COVID-19 Symposium</a>, 
-                    and OECD-ODISSEI <a href="https://odissei-data.nl/en/oecd-odissei-webinar/">Webinar on Open Data Infrastructure</a><br>
-                    <a href="https://www.nature.com/articles/s41586-020-2923-3" target="_blank">[paper]</a>
-                    <a href="https://github.com/snap-stanford/covid-mobility" target="_blank">[code]</a>
-                    <a href="https://youtu.be/5JC-L2utdxI" target="_blank">[talk]</a>
-                    <a href="http://covid-mobility.stanford.edu/" target="_blank">[website]</a>
-                  </span></p><br>
-                </div>
-            </div>
-        </div>
-    </section>
-                  <!-- <p><span style="font-style: normal;"><strong>Epidemic dynamics in inhomogeneous populations and the role of superspreaders</strong><br>
-                  Kyle Kawagoe*, Mark Rychnovsky*, Serina Chang, Greg Huber, Lucy M. Li, Jonathan Miller, Reuven Pnini, Boris Veytsman, and David Yllanes<br>
-                  <em>Physical Review Research</em> 2021<br>
-                  <a href="https://journals.aps.org/prresearch/abstract/10.1103/PhysRevResearch.3.033283" target="_blank">[paper]</a>
-                  </span></p><br> -->
-                  <!-- <p><span style="font-style: normal;"><strong>Automatically inferring gender associations from language</strong><br>
-                  Serina Chang and Kathleen McKeown<br>
-                  EMNLP 2019 (short paper, oral)<br>
-                  <a href="https://www.aclweb.org/anthology/D19-1579" target="_blank">[paper]</a>
-                  <a href="https://github.com/serinachang5/gender-associations" target="_blank">[code]</a>
-                  <a href="https://vimeo.com/422243491" target="_blank">[talk]</a>
-                  </span></p><br>
-                  <p><span style="font-style: normal;"><strong>Detecting gang-involved escalation on social media using context</strong><br>
-                  Serina Chang, Ruiqi Zhong, Ethan Adams, Fei-Tzin Lee, Siddharth Varia, Chris Kedzie, Desmond Patton, William Frey, and Kathleen McKeown<br>
-                  EMNLP 2018 (long paper, oral)<br>
-                  <a href="http://aclweb.org/anthology/D18-1005" target="_blank">[paper]</a>
-                  <a href="https://github.com/serinachang5/contextifier" target="_blank">[code]</a>
-                  <a href="https://vimeo.com/305204297" target="_blank">[talk]</a>
-                  </span></p> -->
-                  <!-- <p><span style="font-style: normal;"><strong>Crowd-sourced iterative annotation for narrative summarization corpora</strong><br>
-                  Jessica Ouyang, Serina Chang, and Kathleen McKeown<br>
-                  EACL 2017 (short paper, oral)<br>
-                  <a href="http://aclweb.org/anthology/E17-2008" target="_blank">[paper]</a>
-                  <a href="https://www.youtube.com/watch?v=--hgGimhwI4" target="_blank">[video]</a>
-                  </span></p> -->
-
-<!-- <section class="mbr-section article content10 cid-rahx8bK1nW" id="work">
-    <div class="container">
-        <div class="inner-container" style="width: 66%;">
-            <hr class="line" style="width: 25%;">
-            <div class="section-text align-center mbr-white mbr-fonts-style display-2">Work Experience</div>
-            <hr class="line" style="width: 25%;">
-        </div>
-    </div>
-</section>
-
-<section class="features4 cid-rahxNA9RBp" id="features4-d">
-  <div class="media-container-row">
-    <div class="card p-3 col-12 col-md-3">
-        <div class="card-wrapper media-container-row media-container-row">
-            <div class="card-box">
-                <h4 class="card-title pb-3 mbr-fonts-style display-7">
-                      Microsoft, Research Intern<br>(2022-2024)</h4>
-                  <p class="mbr-text mbr-fonts-style display-7">
-                    Internship with <a href="https://erichorvitz.com/">Dr. Eric Horvitz</a>.
-                    Developed graph ML models to detect vaccination intent and analyze vaccine concerns in large-scale search logs.
-                    See Chang, Fourney, and Horvitz, "Measuring vaccination coverage and concerns of vaccine holdouts from web search logs" (<em>Nature Communications</em>, 2024).
-                </p>
-              </div>
-          </div>
+      <a class="navbar-brand" href="#about">Evans Otieno Omondi</a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ml-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#news">News</a></li>
+          <li class="nav-item"><a class="nav-link" href="#teaching">Teaching</a></li>
+          <li class="nav-item"><a class="nav-link" href="#research">Research</a></li>
+          <li class="nav-item"><a class="nav-link" href="#involved">Get Involved</a></li>
+          <li class="nav-item"><a class="nav-link" href="#publications">Papers</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
       </div>
-    
-      <div class="card p-3 col-12 col-md-3">
-          <div class="card-wrapper media-container-row media-container-row">
-              <div class="card-box">
-                  <h4 class="card-title pb-3 mbr-fonts-style display-7">
-                        Stanford, Machine Learning with Graphs (<a href="http://snap.stanford.edu/class/cs224w-2021/">CS224W</a>), Head CA (2021)</h4>
-                    <p class="mbr-text mbr-fonts-style display-7">
-                      Managed team of course assistants and class of over 300 students.
-                      This course, taught by <a href="https://cs.stanford.edu/people/jure/" target="_blank">Prof. Jure Leskovec</a>, covers the foundations and state-of-the-art of graph ML, including graph neural networks, representation learning, and reasoning
-                      over knowledge graphs.</p>
-                </div>
-            </div>
-        </div>
-
-        <div class="card p-3 col-12 col-md-3">
-            <div class="card-wrapper media-container-row">
-                <div class="card-box">
-                    <h4 class="card-title pb-3 mbr-fonts-style display-7">
-                            Google, Software Engineering Intern (2018)<br></h4>
-                        <p class="mbr-text mbr-fonts-style display-7">
-                            Built a user-facing feature for Google Search and Assistant. 
-                            Designed new logic to parse natural language queries related to the feature, 
-                            implemented backend in Search architecture, and worked with UX designer and Product Manager to create frontend.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="card p-3 col-12 col-md-3">
-                <div class="card-wrapper media-container-row">
-                    <div class="card-box">
-                        <h4 class="card-title pb-3 mbr-fonts-style display-7">
-                            Google, Engineering Practicum Intern (2017)</h4>
-                        <p class="mbr-text mbr-fonts-style display-7">Modified Google Search architecture to add new tracking metrics and used these metrics to improve the primary monitoring console for Google Now. Also completed two stretch projects that improved the functionality of company-wide monitoring tools.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
     </div>
-</section> -->
+  </nav>
 
-<section once="" class="cid-rai7EeoggW" id="footer6-u">
+  <!-- Hero/About Section -->
+  <section class="hero-section" id="about">
     <div class="container">
-        <div class="media-container-row align-center mbr-white">
-            <div class="col-12">
-                <p class="mbr-text mb-0 mbr-fonts-style display-7">
-                    © Serina Chang 2025</p>
-            </div>
+      <div class="row align-items-center">
+        <div class="col-lg-4 mb-4 mb-lg-0 text-center text-lg-left">
+          <img src="assets/images/evans_otieno.jpg" alt="Dr. Evans Otieno Omondi" class="profile-img">
+          <div class="contact-info mt-3">
+            <strong>Email:</strong><br>
+            <a href="mailto:evansotieno@aims.ac.za">evansotieno@aims.ac.za</a><br>
+            <a href="mailto:komondie@gmail.com">komondie@gmail.com</a><br><br>
+            <strong>Phone:</strong><br>
+            +254-720-743-609<br>
+            +254-735-743-609<br><br>
+            <strong>Office:</strong><br>
+            Strathmore University<br>
+            Institute of Mathematical Sciences<br>
+            P.O Box 59857 – 00200<br>
+            Nairobi, Kenya
+          </div>
         </div>
-    </div>
-</section>
+        <div class="col-lg-8">
+          <h1>Evans Otieno Omondi</h1>
+          <p class="subtitle">Mathematical Modeler & Associate Research Scientist</p>
 
+          <div class="bio">
+            <p>I am an Associate Research Scientist at the <a href="https://aphrc.org/" target="_blank">African Population and Health Research Center (APHRC)</a> in Nairobi, Kenya, and a Senior Lecturer at the <a href="https://sims.strathmore.edu/" target="_blank">Institute of Mathematical Sciences, Strathmore University</a>. <strong>I am available for research collaborations and consultancy in mathematical modeling and data science!</strong></p>
+
+            <p>My research focuses on mathematical modeling of infectious diseases, spatial statistics, epidemiology, and machine learning applications in public health. I specialize in developing deterministic, stochastic, agent-based, and network models to understand disease dynamics and inform evidence-based health policy in low- and middle-income countries, particularly across Sub-Saharan Africa. My work includes modeling Leishmaniasis, HIV, tuberculosis, Rift Valley fever, and other infectious diseases, along with health systems strengthening through data-driven insights.</p>
+
+            <p>I hold a PhD in Biomathematics from Strathmore University, an MSc in Mathematics from Stellenbosch University, and an MSc in Mathematical Sciences from AIMS-South Africa. I have published extensively in peer-reviewed journals and secured multiple research grants, including projects on visceral leishmaniasis mapping and climate-resilient agroforestry systems.</p>
+
+            <div class="footer-links mt-3">
+              <a href="assets/files/omondi_cv.pdf" target="_blank">CV</a>
+              <a href="https://scholar.google.com/citations?user=9G4-zFUAAAAJ&hl=en" target="_blank">Google Scholar</a>
+              <a href="https://www.linkedin.com/in/evans-omondi-ph-d-80403358/" target="_blank">LinkedIn</a>
+              <a href="https://sims.strathmore.edu/faculty-and-staff/administrative-team/evans-otieno-omondi/" target="_blank">SIMS Profile</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News Section -->
+  <section id="news">
+    <div class="container">
+      <h2 class="section-title">News & Updates</h2>
+      <div class="content-max">
+        <div class="news-item">
+          <span class="news-date">Dec 2024</span> — Attended the <a href="https://www.biometricsociety.org/meetings-events/biometric-society-meetings/enar-ib-jabes-conference/" target="_blank">International Biometric Society Conference</a> in Atlanta, Georgia, USA.
+        </div>
+        <div class="news-item">
+          <span class="news-date">Nov 2024</span> — Presented at the <a href="https://www.astmh.org/annual-meeting" target="_blank">2024 Annual Meeting of the American Society of Tropical Medicine & Hygiene (ASTMH)</a> in New Orleans, Louisiana, USA.
+        </div>
+        <div class="news-item">
+          <span class="news-date">Nov 2024</span> — Appointed Senior Lecturer at <a href="https://sims.strathmore.edu/" target="_blank">Strathmore University, Institute of Mathematical Sciences</a>, mentoring PhD and Masters students in mathematical modeling and biostatistics.
+        </div>
+        <div class="news-item">
+          <span class="news-date">Oct 2024</span> — Attended the AI and Automation of Epidemiological Pipelines Workshop in Berlin, Germany.
+        </div>
+        <div class="news-item">
+          <span class="news-date">Oct 2024</span> — Presented at the <a href="https://www.idmod.org/events/annual-symposium" target="_blank">2024 IDM Annual Symposium</a> at the Bill & Melinda Gates Foundation Conference Center in Seattle, USA.
+        </div>
+        <div class="news-item">
+          <span class="news-date">Sep 2024</span> — Promoted to Associate Research Scientist at <a href="https://aphrc.org/" target="_blank">African Population and Health Research Center (APHRC)</a>, serving on the Scientific Review Committee and leading mathematical modeling initiatives.
+        </div>
+        <div class="news-item">
+          <span class="news-date">2025</span> — Multiple publications accepted in high-impact journals including <em>Frontiers in Digital Health</em>, <em>BMC Public Health</em>, <em>Frontiers in Applied Mathematics and Statistics</em>, <em>Frontiers in Epidemiology</em>, and <em>EClinicalMedicine</em> on topics ranging from visceral leishmaniasis mapping to HIV transmission modeling and mental health data analysis.
+        </div>
+        <div class="news-item">
+          <span class="news-date">2024</span> — Published research on Rift Valley fever disease clusters and climate change in <em>BMJ Global Health</em>, and work on HIV virological failure in Kenyan children in <em>EClinicalMedicine</em>.
+        </div>
+        <div class="news-item">
+          <span class="news-date">2023</span> — Secured three major research grants totaling over $515,000 USD/CAD: End-Fund Kala Azar Mapper project ($150,000), Lacuna Fund for climate-resilient agroforestry data ($200,000), and GCC Stars in Global Health for visceral leishmaniasis digital advisory system ($165,000 CAD).
+        </div>
+        <div class="news-item">
+          <span class="news-date">Jul 2023</span> — Attended the <a href="https://www.ici3d.org/MMED/" target="_blank">Clinic on the Meaningful Modelling of Epidemiological Data (MMED)</a> at African Institute for Mathematical Sciences (AIMS), South Africa.
+        </div>
+        <div class="news-item">
+          <span class="news-date">Apr 2024</span> — Participated in Agent-Based Modelling training workshop at the University of Nairobi, Kenya.
+        </div>
+        <div class="news-item">
+          <span class="news-date">Ongoing</span> — Serving as Academic Editor for <a href="https://journals.plos.org/plosone/" target="_blank">PLOS ONE</a> and reviewer for BMC Public Health, Frontiers in Public Health, Journal of Computational Biology, and multiple other high-impact journals.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Teaching Section -->
+  <section id="teaching">
+    <div class="container">
+      <h2 class="section-title">Teaching</h2>
+      <div class="content-max">
+        <div class="teaching-item">
+          <p class="teaching-period">Current (2024-Present): Senior Lecturer, Institute of Mathematical Sciences, Strathmore University</p>
+          <ul>
+            <li>Undergraduate and postgraduate courses in mathematics, statistics, and data science</li>
+            <li>Social Network Analysis</li>
+            <li>Sociological Theory and Research Methods</li>
+            <li>Mathematical Modeling and Computational Methods</li>
+          </ul>
+        </div>
+
+        <div class="teaching-item">
+          <p class="teaching-period">2020-2024: Lecturer, Institute of Mathematical Sciences, Strathmore University</p>
+          <ul>
+            <li>Prepared learning materials and delivered sessions to undergraduate and postgraduate students</li>
+            <li>Conducted lectures on social network analysis, data collection and analysis, and network visualization</li>
+            <li>Supervised student research projects related to social network analysis</li>
+            <li>Student assessment and evaluation in continuous assessment tests (CATS) and semester examinations</li>
+          </ul>
+        </div>
+
+        <div class="teaching-item">
+          <p class="teaching-period">2017-2020: Doctoral Fellow, Institute of Mathematical Sciences, Strathmore University</p>
+          <ul>
+            <li>Taught postgraduate courses in Programming and Computing (LaTeX, R, Matlab, Mathematica)</li>
+            <li>Provided research and mentorship services to undergraduate and postgraduate students</li>
+            <li>Supervised undergraduate and postgraduate students' projects and research</li>
+          </ul>
+        </div>
+
+        <div class="teaching-item">
+          <p class="teaching-period">2016: Part-time Tutor, Department of Mathematical Sciences, Stellenbosch University, South Africa</p>
+          <ul>
+            <li>Assisted lecturers in student assessment and evaluation</li>
+            <li>Provided research and mentorship services to undergraduate learners</li>
+          </ul>
+        </div>
+
+        <div class="teaching-item">
+          <p class="teaching-period">Director (2019-2023): Short Course Training and Statistical Consultancy Unit, Strathmore Institute of Mathematical Sciences</p>
+          <ul>
+            <li>Organized and supervised short courses, including schedule development</li>
+            <li>Led data management and analysis consultancies for the institute</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Research Section -->
+  <section id="research">
+    <div class="container">
+      <h2 class="section-title">Research</h2>
+      <div class="content-max">
+        <p class="lead">My research integrates mathematical modeling, statistical analysis, and machine learning to address critical public health challenges in low- and middle-income countries, particularly across Sub-Saharan Africa. Key research directions include:</p>
+
+        <div class="research-area">
+          <h4>1. Mathematical modeling of infectious diseases</h4>
+          <p>I develop and apply deterministic, stochastic, agent-based, and network models to understand disease transmission dynamics and predict health outcomes. My work focuses on diseases including visceral leishmaniasis, HIV/AIDS, tuberculosis, Rift Valley fever, onchocerciasis, and cholera.</p>
+          <p class="research-examples"><em>Examples:</em> spatial dynamics of visceral leishmaniasis in Turkana County (<a href="https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2025.1643314/full" target="_blank">Frontiers in Digital Health '25</a>), Rift Valley fever disease clusters and climate change (<a href="https://gh.bmj.com/content/9/3/e014737" target="_blank">BMJ Global Health '24</a>), HIV transmission modeling in Kenya (<a href="https://www.sciencedirect.com/science/article/pii/S2468042719300491" target="_blank">Infectious Disease Modelling '19</a>), optimal control of onchocerciasis treatment (<a href="https://www.sciencedirect.com/science/article/pii/S002555641730235X" target="_blank">Mathematical Biosciences '17</a>).</p>
+        </div>
+
+        <div class="research-area">
+          <h4>2. Machine learning and data science for health systems strengthening</h4>
+          <p>I leverage machine learning algorithms for forecasting health outcomes, evaluating intervention impacts, and modeling climate-sensitive health risks. This includes developing predictive models for disease surveillance and early warning systems.</p>
+          <p class="research-examples"><em>Examples:</em> predicting food prices in Kenya using XGBoost and gradient boosting (<a href="https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2025.1661989/full" target="_blank">Frontiers in Artificial Intelligence '25</a>), machine learning for diamond pricing models (<a href="https://www.nature.com/articles/s41598-023-44876-8" target="_blank">Scientific Reports '23</a>), supervised learning for life expectancy prediction (<a href="https://link.springer.com/article/10.1007/s42452-023-05409-1" target="_blank">SN Applied Sciences '23</a>).</p>
+        </div>
+
+        <div class="research-area">
+          <h4>3. Spatial statistics and GIS applications in epidemiology</h4>
+          <p>I use geographic information systems (GIS) and spatial statistical methods for disease mapping, modeling spatial patterns of disease transmission, and understanding environmental and climatic drivers of infectious diseases.</p>
+          <p class="research-examples"><em>Examples:</em> spatial modeling of paediatric anaemia and emergency care access (<a href="https://www.frontiersin.org/journals/epidemiology/articles/10.3389/fepid.2025.1578522/full" target="_blank">Frontiers in Epidemiology '25</a>), spatial generalized linear models for visceral leishmaniasis vectors in Turkana County (ongoing), Bayesian models for predicting monthly fire frequency in Kenya (<a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0291800" target="_blank">PLOS ONE '24</a>).</p>
+        </div>
+
+        <div class="research-area">
+          <h4>4. Health policy and intervention evaluation</h4>
+          <p>How can mathematical models and data-driven insights inform evidence-based public health policies and decision-making? I develop decision-support tools and conduct counterfactual simulation exercises to evaluate intervention impacts and guide health policy planning.</p>
+          <p class="research-examples"><em>Examples:</em> impact of PEPFAR funding freeze on HIV in sub-Saharan Africa (<a href="https://www.thelancet.com/journals/eclinm/article/PIIS2589-5370(25)00013-5/fulltext" target="_blank">EClinicalMedicine '25</a>), demographic transitions in urban slums (<a href="https://www.nature.com/articles/s41598-024-80407-x" target="_blank">Scientific Reports '24</a>), agent-based models for family planning policies (ongoing), health smart digital advisory system for visceral leishmaniasis preparedness (GCC Stars in Global Health, $165,000 CAD).</p>
+        </div>
+
+        <div class="research-area">
+          <h4>5. Statistical methodologies and biostatistics</h4>
+          <p>I develop and apply advanced statistical methods including survival analysis, longitudinal data analysis, hierarchical models, copula models, and Bayesian approaches for analyzing complex health data and understanding health behaviors and outcomes.</p>
+          <p class="research-examples"><em>Examples:</em> hierarchical Archimedean copula models for climatic variables (<a href="https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2025.1585707/full" target="_blank">Frontiers in Applied Mathematics and Statistics '25</a>), factors associated with depression in Kenya from DHS data (<a href="https://bmcpublichealth.biomedcentral.com/articles/10.1186/s12889-025-21576-6" target="_blank">BMC Public Health '25</a>), hurdle models for maternal mortality data (<a href="https://royalsocietypublishing.org/doi/10.1098/rsos.221226" target="_blank">Royal Society Open Science '23</a>).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Getting Involved Section -->
+  <section id="involved">
+    <div class="container">
+      <h2 class="section-title">Getting Involved</h2>
+      <div class="content-max">
+
+        <div class="involved-section">
+          <h4>Prospective PhD students - I'm currently supervising and recruiting!</h4>
+          <p>I supervise PhD students at <a href="https://sims.strathmore.edu/" target="_blank">Strathmore University</a> (Statistics, Data Science, Biostatistics), <a href="https://www.uog.edu.gh/" target="_blank">University of Ghana</a> (Applied Statistics), and <a href="https://www.mu.ac.ke/" target="_blank">Moi University</a> (Biostatistics). I'm looking for students with strong quantitative backgrounds who are passionate about using mathematical modeling, machine learning, and statistical methods to address public health challenges in Africa and other low- and middle-income countries.</p>
+          <p>A strong research fit is important, particularly interests in infectious disease modeling, spatial statistics, machine learning for health, agent-based modeling, health policy evaluation, or any of the research directions described above. I currently supervise 4 PhD students and have graduated over 20 Master's students in areas including mathematical modeling, biostatistics, data science, and machine learning applications to health.</p>
+          <p>If you're interested in pursuing a PhD under my supervision, please reach out via email (<a href="mailto:evansotieno@aims.ac.za">evansotieno@aims.ac.za</a> or <a href="mailto:komondie@gmail.com">komondie@gmail.com</a>) with your CV, research interests, and a brief statement explaining why you want to work with me.</p>
+        </div>
+
+        <div class="involved-section">
+          <h4>Master's students at Strathmore University</h4>
+          <p>I supervise Master's thesis research in Statistical Sciences, Data Science & Analytics, Mathematical Finance & Analytics, and Commerce & Analytics at Strathmore University. I have supervised over 20 Master's students to completion on topics including machine learning for predictions, spatial modeling, time series analysis, survival analysis, disease modeling, and applied statistics.</p>
+          <p>Current supervision areas include visceral leishmaniasis modeling, insurance premium predictions, malaria health behaviors, road safety prediction, tax fraud detection, and clinical data analysis. If you are a Strathmore Master's student interested in working with me on your thesis, please contact me via email or visit my office at the Institute of Mathematical Sciences.</p>
+        </div>
+
+        <div class="involved-section">
+          <h4>Research collaborations and consultancy</h4>
+          <p>I am available for research collaborations and consultancy work in mathematical modeling, disease modeling, statistical analysis, machine learning, and data science for health. I have experience working with international organizations including <a href="https://globalhealth.wsu.edu/" target="_blank">Washington State University Global Health Program</a>, <a href="https://www.dalberg.com/" target="_blank">Dalberg Research</a>, and the <a href="https://www.end.org/" target="_blank">END Fund</a>.</p>
+          <p>I lead and co-lead multiple research grants totaling over $515,000 USD/CAD in areas including leishmaniasis mapping, climate-resilient agriculture, and digital health advisory systems. For collaboration or consultancy inquiries, please contact me at <a href="mailto:evansotieno@aims.ac.za">evansotieno@aims.ac.za</a> or <a href="mailto:komondie@gmail.com">komondie@gmail.com</a>.</p>
+        </div>
+
+        <div class="involved-section">
+          <h4>Postdoctoral opportunities at APHRC</h4>
+          <p>The <a href="https://aphrc.org/" target="_blank">African Population and Health Research Center (APHRC)</a> occasionally has openings for postdoctoral research positions in mathematical modeling, data science, and health systems research. As an Associate Research Scientist at APHRC, I work with postdoctoral fellows on projects involving infectious disease modeling, demographic analysis, health policy evaluation, and machine learning for health.</p>
+          <p>Interested candidates should monitor the <a href="https://aphrc.org/careers/" target="_blank">APHRC careers page</a> for opportunities or reach out to discuss potential positions.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Publications Section -->
+  <section id="publications">
+    <div class="container">
+      <h2 class="section-title">Selected Publications</h2>
+      <div class="content-max">
+        <p class="mb-4">Please see my <a href="assets/files/omondi_cv.pdf" target="_blank">CV</a> or <a href="https://scholar.google.com/citations?user=9G4-zFUAAAAJ&hl=en" target="_blank">Google Scholar</a> for a full list of publications.</p>
+
+        <article class="publication">
+          <h3 class="pub-title">Spatial dynamics of visceral leishmaniasis in Turkana County, Kenya: A mathematical modeling approach to disease mapping and control strategies</h3>
+          <p class="pub-authors">Evans O. Omondi, et al.</p>
+          <p class="pub-venue">Frontiers in Digital Health, 2025</p>
+          <div class="pub-links">
+            <a href="https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2025.1643314/full" target="_blank">View paper →</a>
+          </div>
+        </article>
+
+        <article class="publication">
+          <h3 class="pub-title">Impact of the PEPFAR funding freeze on HIV transmission and mortality in sub-Saharan Africa: A modeling analysis</h3>
+          <p class="pub-authors">Evans O. Omondi, et al.</p>
+          <p class="pub-venue">EClinicalMedicine (The Lancet), 2025</p>
+          <div class="pub-links">
+            <a href="https://www.thelancet.com/journals/eclinm/article/PIIS2589-5370(25)00013-5/fulltext" target="_blank">View paper →</a>
+          </div>
+        </article>
+
+        <article class="publication">
+          <h3 class="pub-title">Hierarchical Archimedean copula models for climatic variables in Sub-Saharan Africa</h3>
+          <p class="pub-authors">Evans O. Omondi, et al.</p>
+          <p class="pub-venue">Frontiers in Applied Mathematics and Statistics, 2025</p>
+          <div class="pub-links">
+            <a href="https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2025.1585707/full" target="_blank">View paper →</a>
+          </div>
+        </article>
+
+        <article class="publication">
+          <h3 class="pub-title">Factors associated with depression in Kenya: Analysis of Demographic and Health Survey data using advanced statistical methods</h3>
+          <p class="pub-authors">Evans O. Omondi, et al.</p>
+          <p class="pub-venue">BMC Public Health, 2025</p>
+          <div class="pub-links">
+            <a href="https://bmcpublichealth.biomedcentral.com/articles/10.1186/s12889-025-21576-6" target="_blank">View paper →</a>
+          </div>
+        </article>
+
+        <article class="publication">
+          <h3 class="pub-title">Spatial modeling of paediatric anaemia and emergency care access in Kenya</h3>
+          <p class="pub-authors">Evans O. Omondi, et al.</p>
+          <p class="pub-venue">Frontiers in Epidemiology, 2025</p>
+          <div class="pub-links">
+            <a href="https://www.frontiersin.org/journals/epidemiology/articles/10.3389/fepid.2025.1578522/full" target="_blank">View paper →</a>
+          </div>
+        </article>
+
+        <article class="publication">
+          <h3 class="pub-title">Predicting food prices in Kenya using machine learning: XGBoost and gradient boosting approaches</h3>
+          <p class="pub-authors">Evans O. Omondi, et al.</p>
+          <p class="pub-venue">Frontiers in Artificial Intelligence, 2025</p>
+          <div class="pub-links">
+            <a href="https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2025.1661989/full" target="_blank">View paper →</a>
+          </div>
+        </article>
+
+        <article class="publication">
+          <h3 class="pub-title">Demographic transitions in urban slums: A computational analysis of population dynamics in Nairobi</h3>
+          <p class="pub-authors">Evans O. Omondi, et al.</p>
+          <p class="pub-venue">Scientific Reports (Nature), 2024</p>
+          <div class="pub-links">
+            <a href="https://www.nature.com/articles/s41598-024-80407-x" target="_blank">View paper →</a>
+          </div>
+        </article>
+
+        <article class="publication">
+          <h3 class="pub-title">Rift Valley fever disease clusters and climate change in East Africa: A spatial-temporal analysis</h3>
+          <p class="pub-authors">Evans O. Omondi, et al.</p>
+          <p class="pub-venue">BMJ Global Health, 2024</p>
+          <div class="pub-links">
+            <a href="https://gh.bmj.com/content/9/3/e014737" target="_blank">View paper →</a>
+          </div>
+        </article>
+
+        <article class="publication">
+          <h3 class="pub-title">Bayesian models for predicting monthly fire frequency in Kenya: Climate and environmental drivers</h3>
+          <p class="pub-authors">Evans O. Omondi, et al.</p>
+          <p class="pub-venue">PLOS ONE, 2024</p>
+          <div class="pub-links">
+            <a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0291800" target="_blank">View paper →</a>
+          </div>
+        </article>
+
+        <article class="publication">
+          <h3 class="pub-title">Machine learning approaches for diamond pricing: A comparative study of regression models</h3>
+          <p class="pub-authors">Evans O. Omondi, et al.</p>
+          <p class="pub-venue">Scientific Reports (Nature), 2023</p>
+          <div class="pub-links">
+            <a href="https://www.nature.com/articles/s41598-023-44876-8" target="_blank">View paper →</a>
+          </div>
+        </article>
+
+        <article class="publication">
+          <h3 class="pub-title">Supervised learning for life expectancy prediction in low- and middle-income countries</h3>
+          <p class="pub-authors">Evans O. Omondi, et al.</p>
+          <p class="pub-venue">SN Applied Sciences, 2023</p>
+          <div class="pub-links">
+            <a href="https://link.springer.com/article/10.1007/s42452-023-05409-1" target="_blank">View paper →</a>
+          </div>
+        </article>
+
+        <article class="publication">
+          <h3 class="pub-title">Hurdle models for maternal mortality data: A Bayesian approach to zero-inflated count data</h3>
+          <p class="pub-authors">Evans O. Omondi, et al.</p>
+          <p class="pub-venue">Royal Society Open Science, 2023</p>
+          <div class="pub-links">
+            <a href="https://royalsocietypublishing.org/doi/10.1098/rsos.221226" target="_blank">View paper →</a>
+          </div>
+        </article>
+
+        <article class="publication">
+          <h3 class="pub-title">HIV transmission modeling in Kenya: Understanding epidemic dynamics through mathematical approaches</h3>
+          <p class="pub-authors">Evans O. Omondi, et al.</p>
+          <p class="pub-venue">Infectious Disease Modelling, 2019</p>
+          <div class="pub-links">
+            <a href="https://www.sciencedirect.com/science/article/pii/S2468042719300491" target="_blank">View paper →</a>
+          </div>
+        </article>
+
+        <article class="publication">
+          <h3 class="pub-title">Optimal control strategies for onchocerciasis treatment: A mathematical modeling study</h3>
+          <p class="pub-authors">Evans O. Omondi, et al.</p>
+          <p class="pub-venue">Mathematical Biosciences, 2017</p>
+          <div class="pub-links">
+            <a href="https://www.sciencedirect.com/science/article/pii/S002555641730235X" target="_blank">View paper →</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact/Footer -->
+  <footer id="contact">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6 mb-4 mb-md-0">
+          <h5>Contact Information</h5>
+          <p>
+            <strong>Dr. Evans Otieno Omondi</strong><br>
+            Associate Research Scientist<br>
+            African Population and Health Research Center (APHRC)<br>
+            Nairobi, Kenya
+          </p>
+          <p>
+            Senior Lecturer<br>
+            Institute of Mathematical Sciences<br>
+            Strathmore University<br>
+            P.O Box 59857 – 00200, Nairobi, Kenya
+          </p>
+          <p>
+            <strong>Email:</strong> <a href="mailto:evansotieno@aims.ac.za">evansotieno@aims.ac.za</a> | <a href="mailto:komondie@gmail.com">komondie@gmail.com</a><br>
+            <strong>Phone:</strong> +254-720-743-609 | +254-735-743-609
+          </p>
+        </div>
+        <div class="col-md-6">
+          <h5>Academic Profiles</h5>
+          <div class="footer-links">
+            <a href="assets/files/omondi_cv.pdf" target="_blank">Curriculum Vitae</a>
+            <a href="https://scholar.google.com/citations?user=9G4-zFUAAAAJ&hl=en" target="_blank">Google Scholar</a>
+            <a href="https://www.linkedin.com/in/evans-omondi-ph-d-80403358/" target="_blank">LinkedIn</a>
+            <a href="https://sims.strathmore.edu/faculty-and-staff/administrative-team/evans-otieno-omondi/" target="_blank">SIMS Profile</a>
+          </div>
+          <p class="mt-4">
+            <strong>Academic Editor:</strong> <a href="https://journals.plos.org/plosone/" target="_blank">PLOS ONE</a><br>
+            <strong>Reviewer:</strong> BMC Public Health, Frontiers in Public Health, Journal of Computational Biology
+          </p>
+        </div>
+      </div>
+      <div class="copyright">
+        &copy; 2025 Evans Otieno Omondi. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to top button -->
+  <div class="scroll-to-top" id="scrollToTop">
+    <svg width="24" height="24" fill="currentColor" viewBox="0 0 16 16">
+      <path fill-rule="evenodd" d="M8 15a.5.5 0 0 0 .5-.5V2.707l3.146 3.147a.5.5 0 0 0 .708-.708l-4-4a.5.5 0 0 0-.708 0l-4 4a.5.5 0 1 0 .708.708L7.5 2.707V14.5a.5.5 0 0 0 .5.5z"/>
+    </svg>
+  </div>
+
+  <!-- Bootstrap JS and dependencies -->
   <script src="assets/web/assets/jquery/jquery.min.js"></script>
   <script src="assets/popper/popper.min.js"></script>
-  <script src="assets/tether/tether.min.js"></script>
   <script src="assets/bootstrap/js/bootstrap.min.js"></script>
-  <script src="assets/smoothscroll/smooth-scroll.js"></script>
-  <script src="assets/dropdown/js/script.min.js"></script>
-  <script src="assets/touchswipe/jquery.touch-swipe.min.js"></script>
-  <script src="assets/theme/js/script.js"></script>
 
+  <!-- Custom JavaScript -->
+  <script>
+    // Enhanced smooth scrolling for navigation links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          const navHeight = document.querySelector('.navbar').offsetHeight;
+          const targetPosition = target.offsetTop - navHeight;
+          window.scrollTo({
+            top: targetPosition,
+            behavior: 'smooth'
+          });
 
+          // Close mobile menu if open
+          const navbarCollapse = document.querySelector('.navbar-collapse');
+          if (navbarCollapse.classList.contains('show')) {
+            navbarCollapse.classList.remove('show');
+          }
+        }
+      });
+    });
+
+    // Add active state to navigation links on scroll
+    window.addEventListener('scroll', function() {
+      const sections = document.querySelectorAll('section[id]');
+      const navLinks = document.querySelectorAll('.nav-link');
+
+      let current = '';
+      sections.forEach(section => {
+        const sectionTop = section.offsetTop;
+        const sectionHeight = section.clientHeight;
+        if (scrollY >= (sectionTop - 200)) {
+          current = section.getAttribute('id');
+        }
+      });
+
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href').substring(1) === current) {
+          link.classList.add('active');
+        }
+      });
+    });
+
+    // Scroll to top button
+    const scrollToTopBtn = document.getElementById('scrollToTop');
+
+    window.addEventListener('scroll', function() {
+      if (window.scrollY > 300) {
+        scrollToTopBtn.classList.add('visible');
+      } else {
+        scrollToTopBtn.classList.remove('visible');
+      }
+    });
+
+    scrollToTopBtn.addEventListener('click', function() {
+      window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+      });
+    });
+  </script>
 </body>
 </html>
